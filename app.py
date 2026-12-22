@@ -329,4 +329,4 @@ def test_prediction():
 if __name__ == '__main__':
     logger.info(f"🚀 Iniciando aplicación Flask en modo debug")
     logger.info(f"📊 Estado del modelo: {'✅ Cargado' if model else '❌ No cargado'}")
-    app.run(debug=True, host='0.0.0.0', port=8000)
+    app.run(debug=False, host='127.0.0.1', port=8000)
