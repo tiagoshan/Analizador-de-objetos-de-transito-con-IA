@@ -2,6 +2,8 @@
 
 Aplicación web que clasifica imágenes de objetos de tránsito con una **red neuronal convolucional** entrenada con TensorFlow/Keras.
 
+![Resultado de la clasificación de una señal STOP](docs/screenshot.png)
+
 ## Clases que reconoce
 
 Bicicleta · Carro · Límite de velocidad · Persona · STOP · Semáforo · Camión
