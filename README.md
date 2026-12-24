@@ -41,3 +41,7 @@ pytest
 ```
 
 GitHub Actions las ejecuta en cada push.
+
+## Licencia
+
+[MIT](LICENSE).
