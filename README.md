@@ -30,3 +30,14 @@ Abre `http://localhost:8000`, sube una imagen y recibe la clase predicha con su 
 - Modelo: `my_traffic_object_model.h5`
 - Entrada: imágenes RGB redimensionadas a 128×128
 - Endpoint de predicción: `POST /predict`
+
+## Pruebas
+
+Comprueban la carga del modelo, el preprocesado y las rutas web. No miden la precisión del modelo.
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
+
+GitHub Actions las ejecuta en cada push.
